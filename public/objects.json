@@ -1,0 +1,144 @@
+{
+ "channel": "@bizning_dunyo3d",
+ "objects": [
+  {
+   "id": 1,
+   "nick": "1so_broo",
+   "type": "qasr",
+   "size": "kichik",
+   "x": -78,
+   "z": -20,
+   "color": "#d9c9a8",
+   "water": true
+  },
+  {
+   "id": 2,
+   "nick": "mehroj8220",
+   "type": "qasr",
+   "size": "o'rta",
+   "x": 125,
+   "z": 80,
+   "color": "#2a2a30"
+  },
+  {
+   "id": 3,
+   "nick": "dii1.nara",
+   "type": "maktab",
+   "size": "o'rta",
+   "x": 60,
+   "z": -60,
+   "color": "#f2c14e"
+  },
+  {
+   "id": 4,
+   "nick": "eshimbaeww_011",
+   "type": "samolyot",
+   "size": "o'rta",
+   "x": -120,
+   "z": 100,
+   "color": "#ff8c42"
+  },
+  {
+   "id": 5,
+   "nick": "cholikurbanov_lvl",
+   "type": "bino",
+   "size": "o'rta",
+   "x": 110,
+   "z": -100,
+   "color": "#3d8fe0",
+   "floors": 20
+  },
+  {
+   "id": 6,
+   "nick": "atham.167",
+   "type": "kafe",
+   "size": "o'rta",
+   "x": -40,
+   "z": -100,
+   "color": "#222222"
+  },
+  {
+   "id": 7,
+   "nick": "my__.still.you",
+   "type": "qasr",
+   "size": "ulkan",
+   "x": -215,
+   "z": -150,
+   "color": "#1c1c22",
+   "scale": 6.5
+  },
+  {
+   "id": 8,
+   "nick": "raxmonov.diyorbek1",
+   "type": "masjid",
+   "size": "o'rta",
+   "x": 140,
+   "z": -10,
+   "color": "#e9dcc3"
+  },
+  {
+   "id": 9,
+   "nick": "b4xrombkvv",
+   "type": "tank",
+   "size": "o'rta",
+   "x": 10,
+   "z": 40,
+   "color": "#6b7a4a"
+  },
+  {
+   "id": 10,
+   "nick": "yusuf832232",
+   "type": "bino",
+   "size": "o'rta",
+   "x": 75,
+   "z": 130,
+   "color": "#c9a98b",
+   "floors": 12
+  },
+  {
+   "id": 11,
+   "nick": "zakaryo_299_399",
+   "type": "bank",
+   "size": "o'rta",
+   "x": -5,
+   "z": -30,
+   "color": "#e8e2d0"
+  },
+  {
+   "id": 12,
+   "nick": "nod1r_1909",
+   "type": "qasr",
+   "size": "o'rta",
+   "x": -150,
+   "z": 20,
+   "color": "#cfd8dc"
+  },
+  {
+   "id": 13,
+   "nick": "donekh_akee",
+   "type": "qasr",
+   "size": "o'rta",
+   "x": 210,
+   "z": 120,
+   "color": "#f8f8f4"
+  },
+  {
+   "id": 14,
+   "nick": "waxnozaisoqova",
+   "type": "samolyotli_uy",
+   "size": "o'rta",
+   "x": 30,
+   "z": 170,
+   "color": "#f2d9b1"
+  },
+  {
+   "id": 15,
+   "nick": "messi.191214",
+   "type": "moyka",
+   "size": "o'rta",
+   "x": 190,
+   "z": -140,
+   "color": "#4fc3f7"
+  }
+ ]
+}
