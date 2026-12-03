@@ -644,6 +644,50 @@
    "scale": 1.0,
    "x": -311,
    "z": -104
+  },
+  {
+   "id": 69,
+   "nick": "zakhit677",
+   "type": "haykal",
+   "size": "o'rta",
+   "color": "#8fa3b0",
+   "scale": 1.0,
+   "x": 17,
+   "z": 188,
+   "extra": true
+  },
+  {
+   "id": 70,
+   "nick": "alpamisov_j",
+   "type": "smaylik",
+   "size": "o'rta",
+   "color": "#ffd23f",
+   "scale": 1.0,
+   "x": 151,
+   "z": 114,
+   "extra": true
+  },
+  {
+   "id": 71,
+   "nick": "sarsenbai8840",
+   "type": "monstr",
+   "size": "o'rta",
+   "color": "#4caf50",
+   "scale": 1.0,
+   "x": -127,
+   "z": 140,
+   "extra": true
+  },
+  {
+   "id": 72,
+   "nick": "mehroj8220",
+   "type": "tank_qator",
+   "size": "o'rta",
+   "color": "#6b7a4a",
+   "scale": 1.0,
+   "x": -545,
+   "z": -96,
+   "extra": true
   }
  ]
 }
