@@ -5,8 +5,8 @@
    "id": 1,
    "nick": "1so_broo",
    "type": "qasr",
-   "x": 114,
-   "z": -434,
+   "x": 394,
+   "z": 215,
    "color": "#d9c9a8",
    "water": true,
    "scale": 1.9
@@ -17,7 +17,7 @@
    "type": "qasr",
    "size": "o'rta",
    "x": -653,
-   "z": -112,
+   "z": -115,
    "color": "#2a2a30",
    "army": {
     "count": 1000,
@@ -30,8 +30,8 @@
    "nick": "eshimbaeww_011",
    "type": "samolyot",
    "size": "o'rta",
-   "x": -396,
-   "z": -211,
+   "x": -229,
+   "z": 386,
    "color": "#ff8c42"
   },
   {
@@ -39,7 +39,7 @@
    "nick": "cholikurbanov_lvl",
    "type": "robot_ot",
    "size": "o'rta",
-   "x": -245,
+   "x": -246,
    "z": 593,
    "color": "#15161a",
    "scale": 1.0
@@ -49,10 +49,10 @@
    "nick": "atham.167",
    "type": "kafe",
    "size": "o'rta",
-   "x": 436,
-   "z": -106,
+   "x": 632,
+   "z": 113,
    "color": "#222222",
-   "scale": 3.33
+   "scale": 4.0
   },
   {
    "id": 7,
@@ -60,7 +60,7 @@
    "type": "qasr",
    "size": "ulkan",
    "x": -640,
-   "z": 48,
+   "z": 45,
    "color": "#1c1c22",
    "scale": 6.5
   },
@@ -69,8 +69,8 @@
    "nick": "b4xrombkvv",
    "type": "tank",
    "size": "o'rta",
-   "x": -321,
-   "z": -74,
+   "x": -265,
+   "z": -193,
    "color": "#6b7a4a",
    "scale": 3.75
   },
@@ -79,8 +79,8 @@
    "nick": "yusuf832232",
    "type": "bino",
    "size": "o'rta",
-   "x": -56,
-   "z": 325,
+   "x": -124,
+   "z": 304,
    "color": "#c9a98b",
    "floors": 30,
    "scale": 2.0
@@ -90,8 +90,8 @@
    "nick": "zakaryo_299_399",
    "type": "bank",
    "size": "o'rta",
-   "x": 323,
-   "z": -311,
+   "x": -328,
+   "z": 3,
    "color": "#e8e2d0",
    "scale": 2.5
   },
@@ -100,8 +100,8 @@
    "nick": "nod1r_1909",
    "type": "qasr",
    "size": "o'rta",
-   "x": -221,
-   "z": -390,
+   "x": -99,
+   "z": -437,
    "color": "#cfd8dc",
    "scale": 3.0
   },
@@ -110,8 +110,8 @@
    "nick": "donekh_akee",
    "type": "qasr",
    "size": "o'rta",
-   "x": -436,
-   "z": -104,
+   "x": -391,
+   "z": 220,
    "color": "#f8f8f4",
    "scale": 3.0
   },
@@ -120,8 +120,8 @@
    "nick": "waxnozaisoqova",
    "type": "samolyotli_uy",
    "size": "o'rta",
-   "x": 231,
-   "z": -384,
+   "x": 134,
+   "z": -428,
    "color": "#f2d9b1",
    "scale": 1.67
   },
@@ -130,8 +130,8 @@
    "nick": "messi.191214",
    "type": "moyka",
    "size": "o'rta",
-   "x": -5,
-   "z": -449,
+   "x": -204,
+   "z": -400,
    "color": "#4fc3f7",
    "scale": 2.31
   },
@@ -140,8 +140,8 @@
    "nick": "ozadov_vm",
    "type": "uy_bmw",
    "size": "o'rta",
-   "x": -448,
-   "z": 15,
+   "x": 436,
+   "z": -105,
    "color": "#e8d9c0",
    "scale": 2.14
   },
@@ -150,8 +150,8 @@
    "nick": "uzb_sila_777777777",
    "type": "stadion",
    "size": "o'rta",
-   "x": -98,
-   "z": 438,
+   "x": 437,
+   "z": 102,
    "color": "#2f6fd6"
   },
   {
@@ -170,8 +170,8 @@
    "nick": "muhammadiso8744",
    "type": "askar",
    "size": "o'rta",
-   "x": 209,
-   "z": -255,
+   "x": -43,
+   "z": 325,
    "color": "#4f6b3a",
    "scale": 2.5
   },
@@ -180,8 +180,8 @@
    "nick": "qurbonovzebo4",
    "type": "muzqaymoq",
    "size": "o'rta",
-   "x": 128,
-   "z": 304,
+   "x": -100,
+   "z": -312,
    "color": "#f8bbd0",
    "scale": 3.0
   },
@@ -190,8 +190,8 @@
    "nick": "free_steyl4ff",
    "type": "bino_stadion",
    "size": "o'rta",
-   "x": -128,
-   "z": 304,
+   "x": 315,
+   "z": -89,
    "color": "#7e57c2",
    "floors": 40
   },
@@ -200,8 +200,8 @@
    "nick": "madi__1616",
    "type": "villa",
    "size": "o'rta",
-   "x": -606,
-   "z": 211,
+   "x": -305,
+   "z": -329,
    "color": "#f5f0e6",
    "scale": 1.25
   },
@@ -210,8 +210,8 @@
    "nick": "ra1mov_107",
    "type": "klub",
    "size": "o'rta",
-   "x": -208,
-   "z": 397,
+   "x": -431,
+   "z": -125,
    "color": "#1a1a2e",
    "scale": 1.76
   },
@@ -220,8 +220,8 @@
    "nick": "mardonbekow",
    "type": "mashina",
    "size": "o'rta",
-   "x": -269,
-   "z": 191,
+   "x": 45,
+   "z": 325,
    "color": "#2f8f5b"
   },
   {
@@ -229,8 +229,8 @@
    "nick": "saidislom_vine",
    "type": "stadion",
    "size": "o'rta",
-   "x": -304,
-   "z": 330,
+   "x": -434,
+   "z": 114,
    "color": "#f4f4f4"
   },
   {
@@ -238,8 +238,8 @@
    "nick": "kali_shev",
    "type": "dubai",
    "size": "o'rta",
-   "x": 590,
-   "z": 253,
+   "x": 589,
+   "z": 255,
    "color": "#4a90c2"
   },
   {
@@ -247,7 +247,7 @@
    "nick": "street_boys_pro",
    "type": "qiruvchi",
    "size": "o'rta",
-   "x": 14,
+   "x": 16,
    "z": -642,
    "color": "#8a96a3"
   },
@@ -256,8 +256,8 @@
    "nick": "komilas_blogs",
    "type": "teleminora",
    "size": "o'rta",
-   "x": -308,
-   "z": 118,
+   "x": -195,
+   "z": 264,
    "color": "#e9e6df",
    "scale": 3.0
   },
@@ -266,8 +266,8 @@
    "nick": "ismoilov._.14",
    "type": "saroy",
    "size": "o'rta",
-   "x": 317,
-   "z": -90,
+   "x": 277,
+   "z": -175,
    "color": "#f2c14e",
    "scale": 2.73
   },
@@ -276,8 +276,8 @@
    "nick": "uz1._.777",
    "type": "villa",
    "size": "o'rta",
-   "x": -320,
-   "z": -314,
+   "x": 8,
+   "z": 449,
    "color": "#d9c7a0",
    "scale": 1.25
   },
@@ -286,8 +286,8 @@
    "nick": "mokhi.0923",
    "type": "bunker",
    "size": "o'rta",
-   "x": 323,
-   "z": 311,
+   "x": 208,
+   "z": -253,
    "color": "#8b8f94",
    "scale": 1.36
   },
@@ -296,7 +296,7 @@
    "nick": "k.o.m.k.a007",
    "type": "ajdaho",
    "size": "ulkan",
-   "x": -70,
+   "x": -71,
    "z": 638,
    "color": "#b3261e",
    "scale": 1.5,
@@ -307,8 +307,8 @@
    "nick": "nurss_s2011",
    "type": "gameclub",
    "size": "katta",
-   "x": 123,
-   "z": -306,
+   "x": -194,
+   "z": -264,
    "color": "#2a2550",
    "scale": 1.5
   },
@@ -317,8 +317,8 @@
    "nick": "shaxrambek_fsb_legend",
    "type": "stadion",
    "size": "o'rta",
-   "x": 505,
-   "z": 396,
+   "x": 504,
+   "z": 398,
    "color": "#eceff1",
    "scale": 1.7
   },
@@ -327,8 +327,8 @@
    "nick": "yasmina_8061",
    "type": "parad",
    "size": "o'rta",
-   "x": 488,
-   "z": -417,
+   "x": 489,
+   "z": -416,
    "color": "#4f6b3a",
    "count": 2000
   },
@@ -337,7 +337,7 @@
    "nick": "asqarov_1413",
    "type": "jilqi_ferma",
    "size": "o'rta",
-   "x": 117,
+   "x": 116,
    "z": 631,
    "color": "#8a5a2b",
    "count": 1000
@@ -348,7 +348,7 @@
    "type": "tank_poligon",
    "size": "o'rta",
    "x": 583,
-   "z": -270,
+   "z": -269,
    "color": "#6b7a4a"
   },
   {
@@ -356,8 +356,8 @@
    "nick": "bear.2587870",
    "type": "parad",
    "size": "o'rta",
-   "x": 392,
-   "z": 508,
+   "x": 391,
+   "z": 509,
    "color": "#3b5d8a",
    "count": 1000
   },
@@ -366,7 +366,7 @@
    "nick": "srsb.s014",
    "type": "registon",
    "size": "o'rta",
-   "x": 269,
+   "x": 268,
    "z": 583,
    "color": "#d9b77e"
   },
@@ -375,7 +375,7 @@
    "nick": "umarci_010",
    "type": "koinot_gigant",
    "size": "o'rta",
-   "x": -531,
+   "x": -532,
    "z": 360,
    "color": "#5b3a9d",
    "scale": 1.1
@@ -385,8 +385,8 @@
    "nick": "ozodbek201320",
    "type": "bmw_zavod",
    "size": "o'rta",
-   "x": 26,
-   "z": 448,
+   "x": -449,
+   "z": -7,
    "color": "#eceff1"
   },
   {
@@ -394,8 +394,8 @@
    "nick": "prime_ramos14",
    "type": "stadion",
    "size": "o'rta",
-   "x": 436,
-   "z": 104,
+   "x": 392,
+   "z": -218,
    "color": "#c62828"
   },
   {
@@ -403,8 +403,8 @@
    "nick": "maxmu_d1p",
    "type": "stadion",
    "size": "o'rta",
-   "x": -427,
-   "z": 137,
+   "x": -385,
+   "z": -230,
    "color": "#2e7d32"
   },
   {
@@ -412,8 +412,8 @@
    "nick": "toshev__.012",
    "type": "eyfel",
    "size": "o'rta",
-   "x": 149,
-   "z": 423,
+   "x": -322,
+   "z": 312,
    "color": "#7a6a58",
    "scale": 1.36
   },
@@ -422,8 +422,8 @@
    "nick": "_jarilkasinov_16",
    "type": "gur_amir",
    "size": "o'rta",
-   "x": -484,
-   "z": -422,
+   "x": -482,
+   "z": -424,
    "color": "#2f8fbf",
    "scale": 1.6
   },
@@ -432,8 +432,8 @@
    "nick": "tillouzbprmie777",
    "type": "qozon",
    "size": "o'rta",
-   "x": 207,
-   "z": 256,
+   "x": -260,
+   "z": 199,
    "color": "#1b1b1f",
    "scale": 1.88
   },
@@ -442,8 +442,8 @@
    "nick": "zakhit677",
    "type": "masjid",
    "size": "o'rta",
-   "x": -286,
-   "z": -164,
+   "x": 4,
+   "z": -328,
    "color": "#e8e0cf",
    "scale": 2.31
   },
@@ -452,8 +452,8 @@
    "nick": "_allyvc_",
    "type": "bino",
    "size": "o'rta",
-   "x": -153,
-   "z": -292,
+   "x": 210,
+   "z": 251,
    "color": "#90a4ae",
    "floors": 100,
    "scale": 2.0
@@ -463,8 +463,8 @@
    "nick": "uzb.szc",
    "type": "aeroport",
    "size": "o'rta",
-   "x": -339,
-   "z": -545,
+   "x": -337,
+   "z": -546,
    "color": "#ffffff",
    "scale": 0.8
   },
@@ -473,8 +473,8 @@
    "nick": "turayev_762",
    "type": "makka",
    "size": "o'rta",
-   "x": -583,
-   "z": -268,
+   "x": -582,
+   "z": -270,
    "color": "#111111",
    "scale": 0.85
   },
@@ -484,7 +484,7 @@
    "type": "tirex",
    "size": "o'rta",
    "x": -398,
-   "z": 504,
+   "z": 503,
    "color": "#6b8f3a",
    "scale": 1.0
   },
@@ -493,7 +493,7 @@
    "nick": "turobovadizbek",
    "type": "harbiy_baza",
    "size": "o'rta",
-   "x": 206,
+   "x": 207,
    "z": -626,
    "color": "#6b7a4a",
    "army": {
@@ -507,7 +507,7 @@
    "type": "basseyn",
    "size": "o'rta",
    "x": 369,
-   "z": -526,
+   "z": -525,
    "color": "#35b4f0"
   },
   {
@@ -515,7 +515,7 @@
    "nick": "bek_lvl555",
    "type": "osmon_orol",
    "size": "o'rta",
-   "x": -150,
+   "x": -149,
    "z": -624,
    "color": "#5cc34a",
    "scale": 1.3
@@ -525,8 +525,8 @@
    "nick": "yuld.ashev_176",
    "type": "kazino",
    "size": "o'rta",
-   "x": 632,
-   "z": 112,
+   "x": -607,
+   "z": 209,
    "color": "#b71c1c"
   },
   {
@@ -534,8 +534,8 @@
    "nick": "87.4095950",
    "type": "tovuq_ferma",
    "size": "o'rta",
-   "x": -378,
-   "z": 241,
+   "x": 325,
+   "z": 309,
    "color": "#b23a2e"
   },
   {
@@ -543,8 +543,8 @@
    "nick": "bobosh_2015_",
    "type": "mma_arena",
    "size": "o'rta",
-   "x": 391,
-   "z": -220,
+   "x": 14,
+   "z": -448,
    "color": "#b71c1c"
   },
   {
@@ -552,8 +552,8 @@
    "nick": "lvl.o11o",
    "type": "uchar_supermarket",
    "size": "o'rta",
-   "x": 316,
-   "z": 94,
+   "x": 313,
+   "z": 97,
    "color": "#d32f2f"
   },
   {
@@ -571,8 +571,8 @@
    "nick": "jadid_bahodiriy",
    "type": "anime_studiya",
    "size": "o'rta",
-   "x": -78,
-   "z": -320,
+   "x": 267,
+   "z": 190,
    "color": "#d32f2f"
   },
   {
@@ -580,8 +580,8 @@
    "nick": "shohsanam3690",
    "type": "parilar_qasri",
    "size": "o'rta",
-   "x": 392,
-   "z": 218,
+   "x": -120,
+   "z": 432,
    "color": "#ffc2e0"
   },
   {
@@ -589,8 +589,8 @@
    "nick": "asilbek._.50kg",
    "type": "avtosalon",
    "size": "o'rta",
-   "x": 251,
-   "z": 383,
+   "x": 338,
+   "z": -310,
    "color": "#1e88e5",
    "army": {
     "count": 100,
@@ -602,8 +602,8 @@
    "nick": "otabekh.zz014",
    "type": "uchar_dokon69",
    "size": "o'rta",
-   "x": -117,
-   "z": -433,
+   "x": 241,
+   "z": 378,
    "color": "#d32f2f"
   },
   {
@@ -614,6 +614,36 @@
    "x": 631,
    "z": -116,
    "color": "#1b7a3a"
+  },
+  {
+   "id": 66,
+   "nick": "jabbarov_24",
+   "type": "masjid",
+   "size": "o'rta",
+   "color": "#f2efe6",
+   "scale": 3.2,
+   "x": 248,
+   "z": -374
+  },
+  {
+   "id": 67,
+   "nick": "lvl.__12",
+   "type": "dino_bogi",
+   "size": "o'rta",
+   "color": "#e53935",
+   "scale": 1.0,
+   "x": 135,
+   "z": 428
+  },
+  {
+   "id": 68,
+   "nick": "the.nurzhanvvv",
+   "type": "jahon_kubogi",
+   "size": "o'rta",
+   "color": "#f2c14e",
+   "scale": 1.0,
+   "x": -311,
+   "z": -104
   }
  ]
 }
