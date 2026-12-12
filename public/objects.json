@@ -607,15 +607,6 @@
    "color": "#d32f2f"
   },
   {
-   "id": 65,
-   "nick": "sarsenbai8840",
-   "type": "yangi_yil_archa",
-   "size": "o'rta",
-   "x": 631,
-   "z": -116,
-   "color": "#1b7a3a"
-  },
-  {
    "id": 66,
    "nick": "jabbarov_24",
    "type": "masjid",
@@ -688,6 +679,58 @@
    "x": -545,
    "z": -96,
    "extra": true
+  },
+  {
+   "id": 73,
+   "nick": "mehroj8220",
+   "type": "qalqon_robot",
+   "size": "o'rta",
+   "color": "#2f9e8f",
+   "scale": 1.0,
+   "x": -715,
+   "z": -102,
+   "extra": true
+  },
+  {
+   "id": 74,
+   "nick": "mehroj8220",
+   "type": "nayza_robot",
+   "size": "o'rta",
+   "color": "#8d5a3b",
+   "scale": 1.0,
+   "x": -707,
+   "z": -149,
+   "extra": true
+  },
+  {
+   "id": 75,
+   "nick": "safobek_2009",
+   "type": "restoran",
+   "size": "o'rta",
+   "color": "#f2d9b1",
+   "scale": 1.6,
+   "x": 135,
+   "z": 299
+  },
+  {
+   "id": 76,
+   "nick": "mahammadjon_82",
+   "type": "qasr",
+   "size": "o'rta",
+   "color": "#e8c9a0",
+   "scale": 3.0,
+   "x": -127,
+   "z": -140
+  },
+  {
+   "id": 77,
+   "nick": "ran.mc12",
+   "type": "eyfel",
+   "size": "o'rta",
+   "color": "#7a6a58",
+   "scale": 1.36,
+   "x": -189,
+   "z": 0
   }
  ]
 }
