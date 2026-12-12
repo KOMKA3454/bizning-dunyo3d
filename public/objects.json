@@ -731,6 +731,35 @@
    "scale": 1.36,
    "x": -189,
    "z": 0
+  },
+  {
+   "id": 78,
+   "nick": "odilj_onov201",
+   "type": "haykal",
+   "size": "o'rta",
+   "color": "#8a6d3b",
+   "x": 151,
+   "z": -114
+  },
+  {
+   "id": 79,
+   "nick": "u1uk5ekov007",
+   "type": "bino",
+   "size": "o'rta",
+   "color": "#d9c7a0",
+   "x": -308,
+   "z": 112,
+   "floors": 30,
+   "scale": 2.0
+  },
+  {
+   "id": 80,
+   "nick": "sheih.pubg",
+   "type": "dubai",
+   "size": "o'rta",
+   "color": "#9fb8cc",
+   "x": 17,
+   "z": -188
   }
  ]
 }
