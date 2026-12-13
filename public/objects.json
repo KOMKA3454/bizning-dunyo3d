@@ -760,6 +760,36 @@
    "color": "#9fb8cc",
    "x": 17,
    "z": -188
+  },
+  {
+   "id": 81,
+   "nick": "raxmatullayeva8067",
+   "type": "villa",
+   "size": "o'rta",
+   "color": "#f5f0e6",
+   "scale": 1.25,
+   "x": 628,
+   "z": -134
+  },
+  {
+   "id": 82,
+   "nick": "kamronxamraqulov",
+   "type": "monstr",
+   "size": "o'rta",
+   "color": "#5b1a2a",
+   "scale": 1.0,
+   "x": 111,
+   "z": -308
+  },
+  {
+   "id": 83,
+   "nick": "shirin.abdusalimova",
+   "type": "archa",
+   "size": "o'rta",
+   "color": "#2e9e4f",
+   "scale": 1.0,
+   "x": 637,
+   "z": -84
   }
  ]
 }
