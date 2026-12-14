@@ -790,6 +790,106 @@
    "scale": 1.0,
    "x": 637,
    "z": -84
+  },
+  {
+   "id": 84,
+   "nick": "sultonxonqambarova",
+   "type": "makka",
+   "size": "o'rta",
+   "color": "#111111",
+   "scale": 0.4,
+   "x": 543,
+   "z": -55
+  },
+  {
+   "id": 85,
+   "nick": "hosh1mova_ch",
+   "type": "basseyn",
+   "size": "o'rta",
+   "color": "#35b4f0",
+   "scale": 0.7,
+   "x": 537,
+   "z": 52
+  },
+  {
+   "id": 86,
+   "nick": "saidova__nazokat",
+   "type": "ajdaho",
+   "size": "o'rta",
+   "color": "#7a1f1f",
+   "scale": 0.9,
+   "x": -414,
+   "z": 365
+  },
+  {
+   "id": 87,
+   "nick": "muxammadsodiq2049",
+   "type": "stadion",
+   "size": "o'rta",
+   "color": "#1e88e5",
+   "scale": 1,
+   "x": -415,
+   "z": -335
+  },
+  {
+   "id": 88,
+   "nick": "_1s.lom",
+   "type": "dubai",
+   "size": "o'rta",
+   "color": "#b8c8d8",
+   "scale": 0.7,
+   "x": -491,
+   "z": 251
+  },
+  {
+   "id": 89,
+   "nick": "x_wnoz1m",
+   "type": "haykal",
+   "size": "o'rta",
+   "color": "#6fa39a",
+   "scale": 1.5,
+   "x": 132,
+   "z": 203
+  },
+  {
+   "id": 90,
+   "nick": "cvvt1luz.1",
+   "type": "qasr",
+   "size": "o'rta",
+   "color": "#d8c9a0",
+   "scale": 2.2,
+   "x": -291,
+   "z": 476
+  },
+  {
+   "id": 91,
+   "nick": "havasbek2014",
+   "type": "saroy",
+   "size": "o'rta",
+   "color": "#2b2b33",
+   "scale": 2.5,
+   "x": -161,
+   "z": 528
+  },
+  {
+   "id": 92,
+   "nick": "1mm__yeona_",
+   "type": "park",
+   "size": "o'rta",
+   "color": "#5fbf4a",
+   "scale": 1,
+   "x": 225,
+   "z": 70
+  },
+  {
+   "id": 93,
+   "nick": "cmbk_9777",
+   "type": "mushuk_uylar",
+   "size": "o'rta",
+   "color": "#e9e2d0",
+   "scale": 1,
+   "x": 527,
+   "z": -143
   }
  ]
 }
