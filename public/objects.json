@@ -3010,6 +3010,26 @@
       "z": -147.89,
       "scale": 1,
       "size": "o'rta"
+    },
+    {
+      "id": 306,
+      "nick": "xasanboy_777_xli",
+      "type": "qalqon_robot",
+      "color": "#27b5a9",
+      "scale": 1.65,
+      "size": "katta",
+      "x": 358,
+      "z": -542
+    },
+    {
+      "id": 307,
+      "nick": "_mardonova_3",
+      "type": "bmw_bonus",
+      "color": "#2677ec",
+      "scale": 1,
+      "size": "o'rta",
+      "x": 454,
+      "z": -465
     }
   ]
 }
