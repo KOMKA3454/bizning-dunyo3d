@@ -81,8 +81,8 @@ html,body{height:100%;margin:0;overflow:hidden;background:var(--sky);color:var(-
 #hunt{position:fixed;z-index:8;bottom:calc(env(safe-area-inset-bottom,0px) + 69px);left:50%;transform:translateX(-50%);white-space:nowrap;color:#ffedb1;background:#102349;border:1px solid #ffd56d;box-shadow:0 4px 16px #04102b55;border-radius:24px;padding:12px 20px;font:700 15px var(--display);cursor:pointer}
 #quest{top:50%;left:50%;transform:translate(-50%,-50%);max-height:90%;padding:22px;background:linear-gradient(130deg,#102349,#183953);color:white;border:1px solid #ffda84}
 #quest h2{color:#ffdc83}#quest p{font:600 17px/1.4 var(--display)}
-#answers{display:grid;gap:8px}#answers button{padding:12px;border-radius:12px;background:#fff5d8;color:#122348;font:700 16px var(--display);border:0;cursor:pointer}
-#answers button:disabled{opacity:.4}#quest #note{font-size:14px;color:#9afada;margin-bottom:0}
+#quest #note{font-size:14px;color:#9afada;margin-bottom:0}
+#quest #note{font-size:14px;color:#9afada;margin-bottom:0}
 @media(max-height:500px){#gfxPanel{top:5%;max-height:90%}#hunt{left:12px;transform:none;bottom:65px}}
 </style>
 </head>
@@ -110,7 +110,7 @@ html,body{height:100%;margin:0;overflow:hidden;background:var(--sky);color:var(-
 <button id="hunt" hidden type="button"></button>
 <section class="sheet" id="quest" hidden aria-label="Yangi yil">
 <button class="x" type="button" data-close aria-label="Yopish">×</button>
-<h2>Uchta oltin sovg‘a</h2><p id="riddle"></p><div id="answers"></div><p id="note" aria-live="polite"></p></section>
+<h2>Uchta oltin sovg‘a</h2><p id="riddle"></p><p id="note" aria-live="polite"></p></section>
 <div id="scrim" hidden></div>
 <section id="gfxPanel" class="sheet" hidden aria-label="Grafika sifati">
   <button class="x" type="button" data-close aria-label="Yopish">×</button>
@@ -3013,15 +3013,13 @@ function winter(){
   const attr=new T.BufferAttribute(xyz,3);geom.setAttribute('position',attr);
   const flakes=new T.Points(geom,new T.PointsMaterial({map:new T.CanvasTexture(c),size:.23,transparent:true,opacity:.86,depthWrite:false,fog:false}));
   flakes.frustumCulled=false;scene.add(flakes);
-  const rounds=[
-    [209,'Qor yog‘sa ham, bag‘rimda lava qaynaydi.',['Raketa','Vulqon','Piramida'],1],
-    [299,'Bir joyda aylanaman. Tepamdan butun shahar ko‘rinadi.',['Charxpalak','Teleminora','Samolyot'],0],
-    [262,'Qishda ham yashilman. Yangi yilda boshimga yulduz qo‘yishadi.',['Qasr','Ajdaho','Archa'],2]
-  ];
-  let step=Number(read('gifts2027'))||0;
-  if(!Number.isInteger(step)||step<0||step>3)step=0;
+  const key='giftHunt2027.ids';
+  const ids=[209,299,262];
+  let old=Math.min(3,Math.max(0,parseInt(read('gifts2027'),10)||0));
+  const saved=read(key);
+  const found=new Set(saved===null?ids.slice(0,old):saved.split(',').map(Number).filter(id=>ids.includes(id)));
   const gold=new T.MeshBasicMaterial({color:0xffbf18}),red=new T.MeshBasicMaterial({color:0xf22450}),shine=new T.MeshBasicMaterial({color:0xffec87});
-  const gifts=rounds.map(([id])=>{
+  const gifts=ids.map(id=>{
     const o=objs.find(o=>Number(o.d.id)===id); if(!o)return null;
     const g=new T.Group();scene.add(g);
     box(g,8,6,8,gold,0,0,0);box(g,8.6,1.5,8.6,shine,0,3.4,0);
@@ -3033,38 +3031,62 @@ function winter(){
     const pos=o.pos.clone();pos.y+=o.h+10;
     g.position.copy(pos);return {g,pos,h:4,rad:4};
   });
-  let flying=false,ready=false;
-  const label=()=>hunt.textContent=step===3?'🎁 Maxfiy so‘z':ready?'🎁 Sovg‘ani och':flying?'✨ Uchamiz…':'🎁 Yangi yil  ·  '+step+'/3';
+  const label=()=>hunt.textContent=found.size===3?'🎁 Maxfiy so‘z':'🎁 Yangi yil  ·  '+found.size+'/3';
   function show(){
     openPanel(panel);
-    const msg=el('riddle'), answers=el('answers'), note=el('note');
-    answers.textContent='';note.textContent='';
-    function choice(s,fn){const b=document.createElement('button');b.textContent=s;b.onclick=fn;answers.appendChild(b)}
-    if(step===3){
+    const msg=el('riddle'),note=el('note');
+    if(found.size===3){
       msg.textContent='🎉 3/3 · Maxfiy so‘z — QORPARI';
       note.textContent='Reels izohiga QORPARI va olamingda ko‘rmoqchi bo‘lgan bitta obyektni yoz!';
-      choice('Qayta o‘ynash',()=>{step=0;save('gifts2027',0);label();show()});return;
+    }else{
+      msg.textContent='Olamni kezib, uchta oltin sovg‘ani top. Ko‘rgan sovg‘angning o‘ziga bos!';
+      note.textContent='🎁 '+found.size+'/3 ochildi · Istalgan tartibda topishing mumkin.';
     }
-    const r=rounds[step];msg.textContent=(step+1)+'/3 · '+r[1];
-    r[2].forEach((s,i)=>choice(s,e=>{
-      if(i!==r[3]){e.currentTarget.disabled=true;note.textContent='Yana bir urinib ko‘r!';return}
-      goTo(gifts[step]);sel.o=null;flying=true;label();
-    }));
   }
-  function collect(){
-    if(!ready)return;
-    ready=false;gifts[step].g.visible=false;step++;save('gifts2027',step);label();show();
-    if(step<3)el('note').textContent='✨ '+step+' ta sovg‘a ochildi!';
+  let tap=null,timer;
+  function release(e){
+    const start=tap;tap=null;
+    if(!start||start.id!==e.pointerId||Math.hypot(e.clientX-start.x,e.clientY-start.y)>8||!scrim.hidden)return;
+    const rect=canvas.getBoundingClientRect();
+    const ray=new T.Raycaster();
+    ray.setFromCamera({x:2*(e.clientX-rect.left)/rect.width-1,y:1-2*(e.clientY-rect.top)/rect.height},cam);
+    ray.near=cam.near;ray.far=cam.far;
+    let target=null;
+    gifts.forEach((gift,i)=>{
+      if(found.has(ids[i])||!gift.g.visible)return;
+      const hit=ray.intersectObject(gift.g,true)[0];
+      if(hit){target=gift;ray.far=hit.distance;}
+    });
+    if(!target)return;
+    // Only test actual opaque scene geometry after a gift was hit.
+    ray.far-=.01;
+    function blocked(o){
+      if(!o.visible||o===target.g)return false;
+      if(o.isMesh){
+        const m=o.material;
+        if(m.visible!==false&&m.depthWrite!==false&&m.opacity!==0&&ray.intersectObject(o,false).length)return true;
+      }
+      return o.children.some(blocked);
+    }
+    if(blocked(scene))return;
+    found.add(ids[gifts.indexOf(target)]);target.g.visible=false;save(key,Array.from(found).join(','));
+    clearTimeout(timer);label();
+    if(found.size===3)show();
+    else{
+      hunt.textContent='✨ Ochildi!  ·  '+found.size+'/3';
+      timer=setTimeout(label,1800);
+    }
   }
   if(gifts.every(Boolean)){
-    hunt.hidden=false;label();
-    hunt.onclick=()=>{if(ready)collect();else if(!flying)show()};
-    canvas.addEventListener('pointerup',e=>{
-      if(!ready)return;
-      const ray=new T.Raycaster();
-      ray.setFromCamera({x:2*e.clientX/innerWidth-1,y:1-2*e.clientY/innerHeight},cam);
-      if(ray.intersectObject(gifts[step].g,true).length)collect();
+    hunt.hidden=false;label();hunt.onclick=show;
+    canvas.addEventListener('pointerdown',e=>{
+      tap=e.button===0&&e.isPrimary!==false&&Object.keys(ptrs).length===1?{id:e.pointerId,x:e.clientX,y:e.clientY}:null;
     });
+    canvas.addEventListener('pointermove',e=>{
+      if(tap&&Math.hypot(e.clientX-tap.x,e.clientY-tap.y)>8)tap=null;
+    });
+    canvas.addEventListener('pointercancel',()=>{tap=null});
+    canvas.addEventListener('pointerup',release);
   }
   return (t,dt)=>{
     flakes.visible=snow.checked;
@@ -3079,9 +3101,8 @@ function winter(){
       attr.needsUpdate=true;
     }
     gifts.forEach((gift,i)=>{if(!gift)return;
-      gift.g.visible=i>=step;gift.g.rotation.y=t*.8;gift.g.position.y=gift.pos.y+Math.sin(t*2+i)*.85;
+      gift.g.visible=!found.has(ids[i]);gift.g.rotation.y=t*.8;gift.g.position.y=gift.pos.y+Math.sin(t*2+i)*.85;
     });
-    if(flying&&(!fly||fly.o!==gifts[step])){flying=false;ready=!fly;label()}
   }
 }
 var winterTick;
